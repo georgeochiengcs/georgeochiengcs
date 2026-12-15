@@ -1,4 +1,3 @@
-
 name: Update GitHub Profile Cards
 
 on:
@@ -22,7 +21,7 @@ jobs:
         uses: seijikohara/profile-cards-action@v1
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          username: ochiengGeo
+          username: georgeochiengcs
           cards: overview,languages,contributions
           layout: combined
           output-dir: assets
