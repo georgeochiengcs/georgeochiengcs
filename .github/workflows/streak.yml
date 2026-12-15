@@ -20,7 +20,14 @@ jobs:
 
       - name: Fetch Streak SVG
         run: |
-          curl -s "https://streak-stats.demolab.com?user=ochiengGeo&theme=github-dark-blue&background=0D1117&ring=FF6B2B&fire=FF6B2B&currStreakLabel=1DB899&sideLabels=F0EEE8&border=2A2D3A&dates=8B8FA8" -o build/streak-stats.svg
+          curl --fail --location --silent --show-error --retry 3 \
+            "https://streak-stats.demolab.com?user=georgeochiengcs&theme=github-dark-blue&background=0D1117&ring=FF6B2B&fire=FF6B2B&currStreakLabel=1DB899&sideLabels=F0EEE8&border=2A2D3A&dates=8B8FA8" \
+            -o build/streak-stats.svg
+          grep -q "<svg" build/streak-stats.svg
+          if grep -q "Could not find a user" build/streak-stats.svg; then
+            echo "Streak service could not resolve the GitHub username."
+            exit 1
+          fi
 
       - name: Deploy to output branch
         uses: crazy-max/ghaction-github-pages@v4
