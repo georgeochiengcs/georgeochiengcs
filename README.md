@@ -97,34 +97,14 @@ mission     : Build. Defend. Grow.
 </div>
 
 ---
-
 ## 📺 Currently Consuming
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="180">
-<img src="https://img.shields.io/badge/Rick%20%26%20Morty-0D1117?style=for-the-badge&logo=hbo&logoColor=1DB899"/><br/>
-<sub>🎬 Series — keeps the mind sharp</sub>
-</td>
-<td align="center" width="180">
-<img src="https://img.shields.io/badge/NetworkChuck-0D1117?style=for-the-badge&logo=youtube&logoColor=FF6B2B"/><br/>
-<sub>📡 Networking & cybersecurity labs</sub>
-</td>
-<td align="center" width="180">
-<img src="https://img.shields.io/badge/MyDFIR-0D1117?style=for-the-badge&logo=youtube&logoColor=FF6B2B"/><br/>
-<sub>🔍 SOC & DFIR walkthroughs</sub>
-</td>
-<td align="center" width="180">
-<img src="https://img.shields.io/badge/Java%20Networking-0D1117?style=for-the-badge&logo=java&logoColor=7F77DD"/><br/>
-<sub>🔌 Concept application — sockets, streams & concurrency</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
+| Feed | Title | Focus | Status |
+| :--- | :--- | :--- | :---: |
+| 🎬 **Series** | **Rick & Morty** | Sci-fi — keeps the mind sharp | `🟢 Watching` |
+| 📡 **YouTube** | **NetworkChuck** | Networking & cybersecurity labs | `🟠 Subscribed` |
+| 🔍 **YouTube** | **MyDFIR** | SOC & DFIR walkthroughs | `🟠 Subscribed` |
+| 🔌 **Code** | **Java Networking** | Sockets, streams & concurrency | `🟣 Building` |
 ---
 
 ## 🛠️ Tech Stack & Tools
