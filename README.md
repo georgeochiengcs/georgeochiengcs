@@ -99,13 +99,16 @@ mission     : Build. Defend. Grow.
 ---
 ## 📺 Currently Consuming
 
+<div align="center">
+
 | Feed | Title | Focus | Status |
-| :--- | :--- | :--- | :---: |
+| :---: | :---: | :---: | :---: |
 | 🎬 **Series** | **Rick & Morty** | Sci-fi — keeps the mind sharp | `🟢 Watching` |
 | 📡 **YouTube** | **NetworkChuck** | Networking & cybersecurity labs | `🟠 Subscribed` |
 | 🔍 **YouTube** | **MyDFIR** | SOC & DFIR walkthroughs | `🟠 Subscribed` |
 | 🔌 **Code** | **Java Networking** | Sockets, streams & concurrency | `🟣 Building` |
----
+
+</div>
 
 ## 🛠️ Tech Stack & Tools
 
